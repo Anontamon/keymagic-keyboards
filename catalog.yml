@@ -135,6 +135,12 @@ keyboards:
     official: false
     name: Mon Anonta
 
+  - file: Mon-Anonta/aitmon.km2
+    languages: [mnw]
+    author: Anonta Mon
+    official: false
+    name: မန် Mon (Anonta)
+
   # Pa'O
   - file: PaOh/PaOStandard.km2
     languages: [blk]
